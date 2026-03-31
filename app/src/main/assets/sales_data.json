@@ -1,0 +1,8 @@
+[
+    {"month": "January", "sales": 15000},
+    {"month": "February", "sales": 22000},
+    {"month": "March", "sales": 18000},
+    {"month": "April", "sales": 25000},
+    {"month": "May", "sales": 30000},
+    {"month": "June", "sales": 28000}
+]
